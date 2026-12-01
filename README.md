@@ -1,0 +1,65 @@
+# Open data derived
+
+These are the tables that [Whiteboxx](https://whiteboxx.ai) derives from three publishers' open databases and uses in its
+product. Each publisher releases its database under the Open Database License (ODbL), which asks that a database derived
+from it and used publicly be offered under the same licence. This repository is that copy.
+
+Whiteboxx is not affiliated with these publishers, and they do not endorse these tables. The publishers' own files remain
+the authoritative record.
+
+## Tables
+
+| Folder | What it holds | Rows | Publisher | Edition |
+|---|---|---:|---|---|
+| [`br_aneel_distributed_generation`](br_aneel_distributed_generation/) | Brazil: installations and installed capacity of distributed generation, mostly rooftop solar, by municipality, state and country, by technology and consumer class | 927,862 | ANEEL | file generated 30 November 2026 |
+| [`br_cvm_dfp_filer_counts`](br_cvm_dfp_filer_counts/) | Brazil: companies that filed annual financial statements, by state and sector, 2010 to 2025 | 8,184 | CVM | read 1 December 2026 |
+| [`br_cvm_issuers`](br_cvm_issuers/) | Brazil: companies in the securities regulator's register, and every version of their annual filings from 2010 | 2,571 companies and 14,018 filings | CVM | read 1 December 2026 |
+| [`br_cvm_dfp_statements`](br_cvm_dfp_statements/) | Brazil: balance sheet, income statement and cash flow lines of the latest version of each annual filing, 2010 to 2026 | 4,302,745 | CVM | read 1 December 2026 |
+| [`openholidays_calendar`](openholidays_calendar/) | Public and school holidays of 36 countries and their areas, 2019 to 2027 | 16,603 | OpenHolidays API | read 28 November 2026 |
+
+Each folder has a note that gives the table's source, columns, changes made and limits.
+
+## Licence
+
+Each table in this repository is made available under the **Open Database License (ODbL) 1.0**. The full text is in
+[`LICENSE`](LICENSE) and at <https://opendatacommons.org/licenses/odbl/1-0/>.
+
+The ODbL covers the database. The individual contents of each table remain under the terms of their publisher, linked in
+the table's note.
+
+In short, and the licence text governs: you may copy, use and adapt these tables, commercially too. Keep the notice of
+each table you use. If you publicly use a database you adapted from one of them, offer it under the ODbL. The tables come
+without warranty (section 7 of the licence).
+
+## Notices to keep
+
+- ANEEL: Contains information from [ANEEL, Relação de empreendimentos de Mini e Micro Geração
+  Distribuída](https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida), which is
+  made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+- CVM: Contains information from [CVM Dados Abertos](https://dados.cvm.gov.br/) (DFP annual financial statements and
+  company register), which is made available here under the
+  [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Source: Comissão de Valores
+  Mobiliários (CVM).
+- OpenHolidays: Contains information from the [OpenHolidays API](https://www.openholidaysapi.org/en/)
+  (openholidaysapi.org), which is made available here under the
+  [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+
+## Changes made, in brief
+
+- **ANEEL:** installations are counted and their installed capacity summed by place, technology and consumer class. The
+  table holds counts and sums: no row about one installation and nothing about holders.
+- **CVM:** statement values are converted into reais, register rows of one company are merged, officer, contact,
+  address and auditor columns are dropped, and counts of filing companies are computed.
+- **OpenHolidays:** each holiday becomes one row for each area it applies to, areas are coded in ISO 3166, and the
+  holiday's length in days is computed.
+
+## Files
+
+CSV in UTF-8 with a header row, comma-separated, with fields quoted where needed. Files ending in `.gz` are compressed
+with gzip. An empty cell means the value is not published or does not apply. Several columns are codes with leading zeros:
+import them as text. `SHA256SUMS` holds a checksum of each data file.
+
+## Editions and corrections
+
+Each table is the edition named above. A publisher may have changed its data since. To report an error, open an issue in
+this repository.
