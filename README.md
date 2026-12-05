@@ -1,6 +1,6 @@
 # Open data derived
 
-These are the tables that [Whiteboxx](https://whiteboxx.ai) derives from three publishers' open databases and uses in its
+These are the tables that [Whiteboxx](https://whiteboxx.ai) derives from five publishers' open databases and uses in its
 product. Each publisher releases its database under the Open Database License (ODbL), which asks that a database derived
 from it and used publicly be offered under the same licence. This repository is that copy.
 
@@ -16,6 +16,8 @@ the authoritative record.
 | [`br_cvm_issuers`](br_cvm_issuers/) | Brazil: companies in the securities regulator's register, and every version of their annual filings from 2010 | 2,571 companies and 14,018 filings | CVM | read 1 December 2026 |
 | [`br_cvm_dfp_statements`](br_cvm_dfp_statements/) | Brazil: balance sheet, income statement and cash flow lines of the latest version of each annual filing, 2010 to 2026 | 4,302,745 | CVM | read 1 December 2026 |
 | [`openholidays_calendar`](openholidays_calendar/) | Public and school holidays of 36 countries and their areas, 2019 to 2027 | 16,603 | OpenHolidays API | read 28 November 2026 |
+| [`do_dgcp_procurement`](do_dgcp_procurement/) | Dominican Republic: tenders, awards and contracts recorded by public bodies each month, 2015 to 2026, and their values, by UNSPSC segment, main category and procurement method | 48,015 | DGCP, via the Open Contracting Partnership | files read 5 December 2026 |
+| [`id_icw_procurement`](id_icw_procurement/) | Indonesia: tenders and awards recorded by public bodies each month, 2014 to 2025, and the awards' values, by main category and procurement method, for the country, provinces and regencies | 244,552 | Indonesia Corruption Watch, via the Open Contracting Partnership | files read 5 December 2026 |
 
 Each folder has a note that gives the table's source, columns, changes made and limits.
 
@@ -43,6 +45,13 @@ without warranty (section 7 of the licence).
 - OpenHolidays: Contains information from the [OpenHolidays API](https://www.openholidaysapi.org/en/)
   (openholidaysapi.org), which is made available here under the
   [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+- DGCP: Contains information from the Dirección General de Contrataciones Públicas (DGCP), Dominican Republic, OCDS dataset,
+  which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/),
+  via the Open Contracting Partnership data registry. UNSPSC segment names: AusTender customised UNSPSC codeset (CC BY 3.0 AU).
+- Indonesia Corruption Watch: Contains information from the Indonesia Corruption Watch (ICW) OCDS dataset, which is made
+  available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/), via the Open
+  Contracting Partnership data registry. Provinces and regencies: OCHA Common Operational Dataset administrative boundaries
+  for Indonesia (CC BY-IGO).
 
 ## Changes made, in brief
 
@@ -52,6 +61,8 @@ without warranty (section 7 of the licence).
   address and auditor columns are dropped, and counts of filing companies are computed.
 - **OpenHolidays:** each holiday becomes one row for each area it applies to, areas are coded in ISO 3166, and the
   holiday's length in days is computed.
+- **DGCP and Indonesia Corruption Watch:** contracting records are counted, and their values summed and medianed, by month,
+  category, method and place. The tables hold counts, sums and medians: no row about one tender, award, contract or supplier.
 
 ## Files
 
