@@ -18,7 +18,6 @@ the authoritative record.
 | [`openholidays_calendar`](openholidays_calendar/) | Public and school holidays of 36 countries and their areas, 2019 to 2027 | 16,603 | OpenHolidays API | read 28 November 2026 |
 | [`do_dgcp_procurement`](do_dgcp_procurement/) | Dominican Republic: tenders, awards and contracts recorded by public bodies each month, 2015 to 2026, and their values, by UNSPSC segment, main category and procurement method | 48,015 | DGCP, via the Open Contracting Partnership | files read 5 December 2026 |
 | [`id_icw_procurement`](id_icw_procurement/) | Indonesia: tenders and awards recorded by public bodies each month, 2014 to 2025, and the awards' values, by main category and procurement method, for the country, provinces and regencies | 244,552 | Indonesia Corruption Watch, via the Open Contracting Partnership | files read 5 December 2026 |
-
 | [`stack_overflow_developer_survey`](stack_overflow_developer_survey/) | Reported AI tool use among surveyed respondents by country and role, and the worldwide results | 1,350 | Stack Exchange, Inc. | 2026 Developer Survey |
 
 Each folder has a note that gives the table's source, columns, changes made and limits.
@@ -54,7 +53,6 @@ without warranty (section 7 of the licence).
   available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/), via the Open
   Contracting Partnership data registry. Provinces and regencies: OCHA Common Operational Dataset administrative boundaries
   for Indonesia (CC BY-IGO).
-
 - Stack Exchange, Inc. (2026): Contains information from the [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/), made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Publisher cell contents are under the [Database Contents License (DbCL) 1.0](https://opendatacommons.org/licenses/dbcl/1-0/).
 
 ## Changes made, in brief
@@ -67,7 +65,6 @@ without warranty (section 7 of the licence).
   holiday's length in days is computed.
 - **DGCP and Indonesia Corruption Watch:** contracting records are counted, and their values summed and medianed, by month,
   category, method and place. The tables hold counts, sums and medians: no row about one tender, award, contract or supplier.
-
 - **Stack Overflow Developer Survey:** answers to one multi-select question are tabulated by country and reported role. The table contains group counts, sample sizes and percentages for cohorts with at least 20 answers.
 
 ## Files
