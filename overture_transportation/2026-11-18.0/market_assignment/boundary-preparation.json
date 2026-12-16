@@ -1,0 +1,37 @@
+{
+  "status": "warehouse_reconciled",
+  "known_failure": {
+    "unusable_publisher_land_shapes": 2,
+    "publisher_land_shapes": 272,
+    "publisher_dispute_lines": 47
+  },
+  "australia_candidate": {
+    "method": "BigQuery planar WKB conversion with make_valid enabled",
+    "id": "4420c9c8-f137-4466-9225-6d35a72a445c",
+    "country": "AU",
+    "original_sha256": "c2227c3d8206af343e18ba8a6de8bcebb2e304a66deac70f16072dce44124e0f",
+    "repaired_sha256": "a62c491684f1f78b872100766599b33bfb879bc7d7be874fe2f4c96f55a90c53",
+    "planar_symmetric_difference_square_degrees": 5.768952310165719e-11
+  },
+  "russia_candidate": {
+    "method": "Subdivide the mainland using a 15 by 10 degree grid. Subdivide one failing tile using a 1 degree grid, then a single failing coastal tile using a 0.0625 degree grid. Retain all other original components.",
+    "shapely": "2.1.2",
+    "geos": "3.13.1",
+    "output_wkb": "2D little-endian",
+    "source_id": "ac63467c-e698-452a-bce3-0729d2974a7e",
+    "original_wkb_sha256": "080450382bade88f39abcc4e5fd263e5b2863a84613ba248c52025e7e3a869bd",
+    "count": 4724,
+    "sha256": "b755a6262217a39ea949ec2beb3af21d8eb93388d505fa3801efe38d344b3faa",
+    "original_parts": 4355,
+    "mainland_planar_difference_square_degrees": 1.0350067012060101e-14,
+    "tile_planar_difference_square_degrees": 5.366062141073241e-15,
+    "coastal_tile_planar_difference_square_degrees": 3.1072136561674475e-15,
+    "ordered_components_sha256": "e154147e992be8bd5b41823e7d31f690d93a2538133c9e898588373089f9c9df"
+  },
+  "prepared_reference_warehouse_counts": {
+    "land": 4995,
+    "dispute_lines": 47,
+    "invalid": 0,
+    "whole_polygon_repairs": 1
+  }
+}

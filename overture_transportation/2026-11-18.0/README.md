@@ -9,8 +9,7 @@ Keep the [publisher's notices](https://docs.overturemaps.org/attribution/#transp
 
 The [machine-readable offer](offer.json) uses ODbL §4.6(b). It gives the method for
 reproducing the base projection and the complete list of inputs. The offer and upstream files
-are freely downloadable. This edition covers the base projection. Market assignment and cross-source links
-are outside this edition's scope.
+are freely downloadable. The [market-assignment offer](market_assignment/) covers the same-edition geographic derivative.
 
 ## Reproduce the base projection
 

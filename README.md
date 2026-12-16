@@ -27,6 +27,9 @@ Each folder has a note that gives the table's source, columns, changes made and 
 - [Overture Transportation base projection, 2026-11-18.0](overture_transportation/2026-11-18.0/).
   The [offer](overture_transportation/2026-11-18.0/offer.json) includes the pinned worldwide inputs
   and the method to reproduce Whiteboxx's segments and connectors.
+- [Overture Transportation market assignment, 2026-11-18.0](overture_transportation/2026-11-18.0/market_assignment/).
+  The [offer](overture_transportation/2026-11-18.0/market_assignment/offer.json) includes the additional boundaries,
+  reproduction code and reconciliation for the worldwide geographic projection.
 
 ## Licence
 
