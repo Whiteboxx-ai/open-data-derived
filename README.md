@@ -1,8 +1,8 @@
 # Open data derived
 
-These are the tables that [Whiteboxx](https://whiteboxx.ai) derives from six publishers' open databases and uses in its
+These are the tables that [Whiteboxx](https://whiteboxx.ai) derives from publishers' open databases for its
 product. Each publisher releases its database under the Open Database License (ODbL), which asks that a database derived
-from it and used publicly be offered under the same licence. This repository is that copy.
+from it and used publicly be offered under the same licence. This repository provides the derived tables and reproduction offers.
 
 Whiteboxx is not affiliated with these publishers, and they do not endorse these tables. The publishers' own files remain
 the authoritative record.
@@ -21,6 +21,12 @@ the authoritative record.
 | [`stack_overflow_developer_survey`](stack_overflow_developer_survey/) | Reported AI tool use among surveyed respondents by country and role, and the worldwide results | 1,350 | Stack Exchange, Inc. | 2026 Developer Survey |
 
 Each folder has a note that gives the table's source, columns, changes made and limits.
+
+## Machine-readable reproduction offers
+
+- [Overture Transportation base projection, 2026-11-18.0](overture_transportation/2026-11-18.0/).
+  The [offer](overture_transportation/2026-11-18.0/offer.json) includes the pinned worldwide inputs
+  and the method to reproduce Whiteboxx's segments and connectors.
 
 ## Licence
 

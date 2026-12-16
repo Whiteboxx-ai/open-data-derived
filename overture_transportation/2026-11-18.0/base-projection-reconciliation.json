@@ -1,0 +1,19 @@
+{
+  "release": "2026-11-18.0",
+  "members": {
+    "segment": {
+      "rows": 354631439,
+      "distinct_publisher_ids": 354631439,
+      "invalid_id_bucket_bindings": 0,
+      "files": 128,
+      "connector_position_flags": 641
+    },
+    "connector": {
+      "rows": 425897510,
+      "distinct_publisher_ids": 425897510,
+      "invalid_id_bucket_bindings": 0,
+      "files": 32,
+      "connector_position_flags": 0
+    }
+  }
+}

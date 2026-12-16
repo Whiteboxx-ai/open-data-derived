@@ -1,0 +1,1300 @@
+{
+  "release": "2026-11-18.0",
+  "schema": "2.0.0",
+  "members": {
+    "segment": {
+      "collection_url": "https://stac.overturemaps.org/2026-11-18.0/transportation/segment/collection.json",
+      "collection_sha256": "f6b2e54ce65e586f286dce1599d685c4fe2f2e71f5b59c4a0020bdc6e96f0546",
+      "row_count": 354631439,
+      "files": [
+        {
+          "id": "00000",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00000-96d62577-af14-59d4-9432-81d81dff704e-c000.zstd.parquet",
+          "size_bytes": 490640767,
+          "sha256": "71e06011e9476e4544d13eac1967e7c6a7bcbc8dc55e09a42f8a0baba9586d85",
+          "stac_item_sha256": "e60a717d2adfd9bc862fea5aa83ece48b31e5831442a6b74543a97795496a887",
+          "row_count": 2807431
+        },
+        {
+          "id": "00001",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00001-bedc42ca-9337-537c-a049-da15134ee53a-c000.zstd.parquet",
+          "size_bytes": 394923806,
+          "sha256": "7a4cf56f53e1992307607f109681274f03712120437effd5d4170755978c3666",
+          "stac_item_sha256": "bcc96e0e47830e483e66d179c0f6f73c130bb0433e262b1298ade441e4e3b22f",
+          "row_count": 2795126
+        },
+        {
+          "id": "00002",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00002-d3efb172-b864-55ef-9c3f-3b365b84c388-c000.zstd.parquet",
+          "size_bytes": 434182762,
+          "sha256": "6f9901ff7cf18e3a4cb232be72b9c9820ac6a6bca4d5b408ea730c7e76340528",
+          "stac_item_sha256": "3aefef8b69b132d1e9b2844c4868e716d968735d095ae857de9a49f9efbabcba",
+          "row_count": 2797173
+        },
+        {
+          "id": "00003",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00003-17381235-1584-52d1-bb1a-f3737dbbc753-c000.zstd.parquet",
+          "size_bytes": 461998643,
+          "sha256": "0fc988f09de2014a24aff882c37417040b046da0f90eb8e625b19a3caecd8904",
+          "stac_item_sha256": "b4d707e74daf9cbdbd0d907330430b129e94deb2e238cd39a45d9c615479d5f1",
+          "row_count": 2810807
+        },
+        {
+          "id": "00004",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00004-a6bc4f2a-79c2-52c4-ad7a-ecdbcd4de531-c000.zstd.parquet",
+          "size_bytes": 548452239,
+          "sha256": "bcfc7ac98bb2ccc87fbdc8a6fbbc5c0e97dd0337fb84a6abe8d4d9125ecc85d6",
+          "stac_item_sha256": "75f51475fd656fc7b8b7e295c285e9041cbc0e3bfb462c73187e6279d0b18f24",
+          "row_count": 2815079
+        },
+        {
+          "id": "00005",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00005-29340401-649b-5ecd-a102-3b3dae3a6150-c000.zstd.parquet",
+          "size_bytes": 628367568,
+          "sha256": "c06c69d9752b058e177887e33e38ddeabd0a487101e93e59a6eb89078a8f9fd4",
+          "stac_item_sha256": "4c40170f48d79aad6b9aa686ab73d29d531f526c0478b7f6f46e3bdc0bf8ca56",
+          "row_count": 2828431
+        },
+        {
+          "id": "00006",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00006-f290d356-5ccc-5629-ab9e-a0f8dae5a815-c000.zstd.parquet",
+          "size_bytes": 544275825,
+          "sha256": "00d472372c1d31926d3f344d90289ac651ca2d9eb5a22581529c00ed72fb178d",
+          "stac_item_sha256": "01401ac7a12d4bb1a86d8b34d49226a824ba281f5544460eeecf457feb72bd89",
+          "row_count": 2831271
+        },
+        {
+          "id": "00007",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00007-463df101-c3aa-50bd-8226-7316774bddf6-c000.zstd.parquet",
+          "size_bytes": 557119824,
+          "sha256": "3a3e3aa8419f06e199c0f56bc017615f4fd9e3927ff037410ec8f9d21908d707",
+          "stac_item_sha256": "2f3424239059679c083669282450b88d07302fc5b3f8147b9a8a69b31e8cce05",
+          "row_count": 2839388
+        },
+        {
+          "id": "00008",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00008-39b760f1-0841-5f2e-8c4c-0556381c5634-c000.zstd.parquet",
+          "size_bytes": 532075519,
+          "sha256": "b1e15b56b7550c662b82656b18936b8ea6f9d31f9bc67f9a39d9e77023874264",
+          "stac_item_sha256": "3557eb23cedcca5e7e1c45db52e58a1fb271d5e6aa691932ab276df63b617adc",
+          "row_count": 2826735
+        },
+        {
+          "id": "00009",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00009-6a9845b7-297a-52fb-9ec2-762f3f8f66ac-c000.zstd.parquet",
+          "size_bytes": 455966833,
+          "sha256": "fd71d665f1c9d85f41bf9dfd707cecd0c215d2fb8643dcdebee25af08d15236c",
+          "stac_item_sha256": "0f8d392cbd88bd546ca66ecf4b555c102daedd001512261ce0796751f3177bac",
+          "row_count": 2801302
+        },
+        {
+          "id": "00010",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00010-40935d08-6602-5a2b-95f8-95d3547fc9d2-c000.zstd.parquet",
+          "size_bytes": 591772655,
+          "sha256": "f35687a9a94d92a25f93bfe65c100f82d36581cef6a2eccc96b4ef6a85b9a342",
+          "stac_item_sha256": "dd670b93eba3ec8880174fc4c0d0960701413fb5c70334966c1775121352f71c",
+          "row_count": 2797439
+        },
+        {
+          "id": "00011",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00011-406d0e15-72a9-529d-82a0-9db350c28e6c-c000.zstd.parquet",
+          "size_bytes": 622507100,
+          "sha256": "cae25587cd4b03201a0a36b5317a2cea82abc645d4092f2471946701dd034602",
+          "stac_item_sha256": "3e997b121b892820b431a8fcf59e7a992415d5f4558d316b2c93c6090dc63777",
+          "row_count": 2770963
+        },
+        {
+          "id": "00012",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00012-961a1950-afc1-542c-8e2d-5e4215b2d91a-c000.zstd.parquet",
+          "size_bytes": 529927837,
+          "sha256": "3b6c957ebbbd1be47e5bbbdadc677bc046685168763970755c7ed9f87b344d59",
+          "stac_item_sha256": "7c3e4368a72bb64487739c98556b4229184aa633f91bd81413a02185775f69e4",
+          "row_count": 2758287
+        },
+        {
+          "id": "00013",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00013-9ece5c91-28f5-574a-bccf-cd7c67cc4ce2-c000.zstd.parquet",
+          "size_bytes": 583422219,
+          "sha256": "e10e4fd33121f928797f3c42818aaf9896b47a1d8a8651f46fc766bdae80544c",
+          "stac_item_sha256": "c490a67a73b37b09f23b7d1cd187b56bd6c9f9a3f9a1ace7aaae83a141d4ade9",
+          "row_count": 2807263
+        },
+        {
+          "id": "00014",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00014-b1d55cca-88dc-54c3-8988-1e955673f6df-c000.zstd.parquet",
+          "size_bytes": 545360358,
+          "sha256": "d3145a10e910b353b9c434b98e78ff9c506739651acbd94450e248af5f3f3b98",
+          "stac_item_sha256": "c4aaa788f5d7d9f1dc0bec7f68c724d3b0a9bc90a76ca32273dad4e30ef07480",
+          "row_count": 2832299
+        },
+        {
+          "id": "00015",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00015-e9056ced-7fb8-57b0-9e23-99bbf3176545-c000.zstd.parquet",
+          "size_bytes": 496573949,
+          "sha256": "2a694670c65d542d614ead12f3942b884c6f5d90d24c5d52258b893b186e260b",
+          "stac_item_sha256": "0b33ea47c2a081e8a36c350188cba484ad8ae67038ca5c844867b385e62c1939",
+          "row_count": 2768376
+        },
+        {
+          "id": "00016",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00016-1dc66dc2-f91d-51ef-8b39-b107277de76b-c000.zstd.parquet",
+          "size_bytes": 715126749,
+          "sha256": "f369bedf46941f5bebf8cbb60ea92378ee371efd042514c92050b0685642fd08",
+          "stac_item_sha256": "725dd6c50e59bf6fa4844418625181f23c8f5012d51cb38861f7f9b5728c904d",
+          "row_count": 2755694
+        },
+        {
+          "id": "00017",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00017-6ecdb9b3-900e-50ae-9248-728694a51763-c000.zstd.parquet",
+          "size_bytes": 737125611,
+          "sha256": "90da3756a690e7d2e6abd52350dbd2a76fdaaafac5b24d3ba3af4b24380454bc",
+          "stac_item_sha256": "8aa8c5093c7a016bfe0cf153cabc02e9383fa08ad8777ee3fe515c30dc7a75cb",
+          "row_count": 2779206
+        },
+        {
+          "id": "00018",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00018-69e82c50-df0a-58fd-b707-8ba529ae87f0-c000.zstd.parquet",
+          "size_bytes": 730322943,
+          "sha256": "5dff1e7c4fb1e0ab8475f925806627108564f768f54d743859e6dbb8b692639d",
+          "stac_item_sha256": "b2fac6b8c0b291ccc9a1953c2b8bd59a900fe5623e273ae24c110a47335ac7f3",
+          "row_count": 2746991
+        },
+        {
+          "id": "00019",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00019-35240e14-7c65-5c94-b813-87fb9978f8a2-c000.zstd.parquet",
+          "size_bytes": 776483156,
+          "sha256": "a6e52c91b804145cd49a826b181cabcba69287aab1ebefedea1123bd975abbcf",
+          "stac_item_sha256": "1b876659199c879c1ed6a8254294f77c9b7c56cca609349bf3eef1fcea96dec5",
+          "row_count": 2774483
+        },
+        {
+          "id": "00020",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00020-584bc77e-4cba-52f8-9878-00b6d2a6ac88-c000.zstd.parquet",
+          "size_bytes": 550277144,
+          "sha256": "169e43051255b3b09c48fee3de5d6d6cb44b510a4fdee8ee9d9ae1a5b9b1f23c",
+          "stac_item_sha256": "aefcff212fac8306a70e53e62d19402674878b810bc48aa8548757c16fa4c6e0",
+          "row_count": 2805763
+        },
+        {
+          "id": "00021",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00021-1b5ae07a-0484-58fd-9f39-59e941451c59-c000.zstd.parquet",
+          "size_bytes": 570850403,
+          "sha256": "3cae2699d480bcde1139feb9ef1076da289b7af3b05ed5f6db05200c051d01b9",
+          "stac_item_sha256": "6c2f947cca13b85dea45c6af99f920fc9fe0e96ff14da5a98a69942293099054",
+          "row_count": 2787120
+        },
+        {
+          "id": "00022",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00022-5c3859dd-9332-53dd-81f3-7881baa38cb2-c000.zstd.parquet",
+          "size_bytes": 549476526,
+          "sha256": "c8894e20f1d52bdc92203c594573456e2cb98b2084dc543465d6c3cba1c75d07",
+          "stac_item_sha256": "13971c0fe9030fec338163a18ce57e67fd6576e14881394778bafcfde46faa4d",
+          "row_count": 2769529
+        },
+        {
+          "id": "00023",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00023-b6cb6b40-c3b3-536f-bd5c-609cc8da268e-c000.zstd.parquet",
+          "size_bytes": 594926975,
+          "sha256": "f7bda4d03213f6fb302ad55a9ab996e23fa050acadb137ca587f8f2bcede90cb",
+          "stac_item_sha256": "f40ffe33bcfc859f0e68631224e829670c7f83346d55ba9e4a1ad19efb2d3e56",
+          "row_count": 2792061
+        },
+        {
+          "id": "00024",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00024-3e6c2a6e-6a63-546a-9363-527f4eb12108-c000.zstd.parquet",
+          "size_bytes": 608870883,
+          "sha256": "b8691e29a3a21aa4e70003e8832f5eccf3022d37d1918d2b3c06d4954f7f1bf4",
+          "stac_item_sha256": "4ff759451e79f488ac0bbc5770186780fef6cd9c01fe5cba9cae93e9f26af22a",
+          "row_count": 2806148
+        },
+        {
+          "id": "00025",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00025-7c343289-1dd6-5280-b4be-5417004c5a5d-c000.zstd.parquet",
+          "size_bytes": 686255183,
+          "sha256": "bdb6c694811a705ec1bc7d45d0a272b01fd44a8832a84dcf7e14fafc3e325e2f",
+          "stac_item_sha256": "0279e55bc7bc61167526cd8bca1dd3f7e908fe92ca0eb39176c96afdc690548b",
+          "row_count": 2792773
+        },
+        {
+          "id": "00026",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00026-e629251c-434d-581c-bdf5-a9818a65e24d-c000.zstd.parquet",
+          "size_bytes": 639903076,
+          "sha256": "6408a8a9774190231c0c2d335c737f0cbef6be38862ef0f4b0d69aabcad9fdbc",
+          "stac_item_sha256": "bf56504475af0b5a4718c9265d4f9ae59bb11682e4629cd5a7db7c2aa5e56cc2",
+          "row_count": 2831710
+        },
+        {
+          "id": "00027",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00027-cf23d8fd-be57-5a32-924c-b5deb76b6c2d-c000.zstd.parquet",
+          "size_bytes": 550621652,
+          "sha256": "51ff22aa333a647e37f31fc24af2c6cc2367d7fba57d3c44f0c6ea346e4b42f8",
+          "stac_item_sha256": "a75aae2f07e0fe37c6d78a5e6f477d57757602a81d841dcb0b40b12dba845770",
+          "row_count": 2826745
+        },
+        {
+          "id": "00028",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00028-012786fa-adfe-50ec-8549-5e66de4a039b-c000.zstd.parquet",
+          "size_bytes": 570891519,
+          "sha256": "fa58b9146e8d184664e1dc491161fcecb22dfdd9129584a0e1a8adaa11b6cb44",
+          "stac_item_sha256": "709098bb6e9f492b9e341e4a1b238c69c1a50aa32b5f354278f4a525e40171b7",
+          "row_count": 2758337
+        },
+        {
+          "id": "00029",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00029-1e691653-b8fd-52c5-8321-193d09f85d23-c000.zstd.parquet",
+          "size_bytes": 620875715,
+          "sha256": "dc2421a193f695b3af2dbffea3fa55346c7a5f40bc015002efcc9793a77e2cfe",
+          "stac_item_sha256": "0ca4e5db1fb47a34dace7206ee6faa2e7e432babb47efd54152551d2fed9a89b",
+          "row_count": 2816584
+        },
+        {
+          "id": "00030",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00030-83b14bde-6914-587f-9c67-b09ee5a95f3e-c000.zstd.parquet",
+          "size_bytes": 589343660,
+          "sha256": "7806d5fc37c8b2ca638b25351a72ef618caac4215a7700012da47dd19d0f9da1",
+          "stac_item_sha256": "38b112a3b181e29d09e166b561685d55e472aac01df984251ac123af1b18940b",
+          "row_count": 2818965
+        },
+        {
+          "id": "00031",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00031-82e629e4-d687-5806-a4c4-1405332e1c64-c000.zstd.parquet",
+          "size_bytes": 714091188,
+          "sha256": "77081f041c41bdb9e5dda5310dc31f524554a1bf323aa6bb0aebbde73483792c",
+          "stac_item_sha256": "30fbb5a2b7b77135ed385753a61896cc93a3811d89634e4b87f55a0613796db4",
+          "row_count": 2798398
+        },
+        {
+          "id": "00032",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00032-8b6b2c85-20bd-502d-9436-6ebd16fdd2f0-c000.zstd.parquet",
+          "size_bytes": 471855293,
+          "sha256": "34e1b10af39443d5ba1d774d54c5a6a10367fdeda321f66e6a2abf3e8ca7aec2",
+          "stac_item_sha256": "a259566b28ad34123726514e4b8b898b147c463625af7cae96e4df7849dbcd4b",
+          "row_count": 2708604
+        },
+        {
+          "id": "00033",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00033-c1a2f6ce-0029-5c2e-94c7-397081cf8baa-c000.zstd.parquet",
+          "size_bytes": 505953635,
+          "sha256": "bd94c7c9105f61cf982ee7f8b8f15096e8859dbd4f99c1ba72ab5012215de8ff",
+          "stac_item_sha256": "03787365f87fbf21a98e33826a9ba5984662241878a0b168a0748acdb9b48379",
+          "row_count": 2754580
+        },
+        {
+          "id": "00034",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00034-d7801570-df12-5433-97dc-f156ffd06aba-c000.zstd.parquet",
+          "size_bytes": 530758933,
+          "sha256": "c27b7d66b87c5e8670788d2887c741eb77335fbd77c9df3eb71921b269e28406",
+          "stac_item_sha256": "65d71a642a7388fcb8f15be15173b7da985f24389bbb7ec6bbb552cf3f9d1d0b",
+          "row_count": 2782186
+        },
+        {
+          "id": "00035",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00035-f69600e2-8d8e-5b42-a6c6-8a65a3a1b99d-c000.zstd.parquet",
+          "size_bytes": 497848819,
+          "sha256": "0b2a703ec900b4cff60140b73143996483ccb2734e4e663e1b7811fd12c2a03a",
+          "stac_item_sha256": "d4d94a1f4d2d42248ec43e8c32b554b8eea0bbdd42c7008518321cbc45fc4a0a",
+          "row_count": 2724414
+        },
+        {
+          "id": "00036",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00036-2d0a1393-a031-5cf7-bfb0-52cc4845e440-c000.zstd.parquet",
+          "size_bytes": 483328426,
+          "sha256": "e38815cc03d4f97ecb08dc0288897453396b7d6f97c1ff13be5b299c58f5f57f",
+          "stac_item_sha256": "eb417d70e96f7e7171f2a2a7bef1b8b21e8af8dccf00b9cbc4971a01d3ddff3f",
+          "row_count": 2756017
+        },
+        {
+          "id": "00037",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00037-57d5e1ac-2d62-59dc-ac6d-dbbeb65672f4-c000.zstd.parquet",
+          "size_bytes": 669960195,
+          "sha256": "69cf8436a322e6a14f482aee711264926d9e9dd769bca8083d3d4b676d83628d",
+          "stac_item_sha256": "05065bedb111e41ab5ee172e58475849f194be3d53ba7082be15bb7cd2b9b79d",
+          "row_count": 2823147
+        },
+        {
+          "id": "00038",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00038-980af4c3-9f3a-52de-b930-96a9b2fb8384-c000.zstd.parquet",
+          "size_bytes": 477188604,
+          "sha256": "d1f97cc4a62068c5a97758c878340bad0d944a23c43fb4b5ad5cb6b0168400a2",
+          "stac_item_sha256": "a2ad95f798aca99f85aa8c0883444586e27524b3c3b3358b27763296768642bf",
+          "row_count": 2773103
+        },
+        {
+          "id": "00039",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00039-f8ee2932-2813-57da-af6c-0c7fbbcad31f-c000.zstd.parquet",
+          "size_bytes": 524455979,
+          "sha256": "545489c7477a8dd9c13398398b27f7a69e5423c523421772178843e35a7691ea",
+          "stac_item_sha256": "d7f02768106c4bdb3244ed57c733f3664c2cdca3ec063dabf5e1d05b46920650",
+          "row_count": 2771551
+        },
+        {
+          "id": "00040",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00040-ce8fbc1d-3a9c-5079-a6b6-8d03f0f19d94-c000.zstd.parquet",
+          "size_bytes": 636614820,
+          "sha256": "dcc0a8bf2b35a3bcd6fdf09e2cf655c78d4ecbe737dc9e0ace987642f3e8694a",
+          "stac_item_sha256": "5ba1f0b45a7b34dfcd719ae7f37223d7e9e85a56dda89da5393435bac220221a",
+          "row_count": 2732743
+        },
+        {
+          "id": "00041",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00041-00e09669-d763-5f90-a987-56481df8fa1b-c000.zstd.parquet",
+          "size_bytes": 676202466,
+          "sha256": "67f5ccd7142adaedd7befe3c8b1989c7ae21b1f5af94a9165b2b291d96ea65bc",
+          "stac_item_sha256": "f4794378f499c0805aadc865c77ffb542404954008740f06dc01d54050730609",
+          "row_count": 2709002
+        },
+        {
+          "id": "00042",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00042-bf32548f-0494-59bc-bddb-c2470805a4c8-c000.zstd.parquet",
+          "size_bytes": 662971687,
+          "sha256": "4a3e2064a96e4f0c225c84ade3c0b098c0305007ff7941ae0b3f0d8f3db324bb",
+          "stac_item_sha256": "dd2685859d41c5453d9db08bfd8bbd9fdbf0617f7560aa3a7eaae99c35947dc6",
+          "row_count": 2754794
+        },
+        {
+          "id": "00043",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00043-f0532804-231c-5726-93c6-b6459c5f1b0b-c000.zstd.parquet",
+          "size_bytes": 771764101,
+          "sha256": "7966d51d14a998a3b9aa1bc3c8cf1186f8e2198a7a2eb664b35c86eb1b2925e7",
+          "stac_item_sha256": "06765e26ef2b6ef079be9d8729f05ead50cf1f573567506c85ccd1117cca1d95",
+          "row_count": 2769324
+        },
+        {
+          "id": "00044",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00044-245cf5af-bcf5-58eb-8526-db6aa3bbdfbb-c000.zstd.parquet",
+          "size_bytes": 598571311,
+          "sha256": "eb94fe7d01df4dd6770a7dd73c2d75420ecf15decf9f57aba179bcd4a6288d65",
+          "stac_item_sha256": "750b8cf5ded51aa70e1c61e4c3887cd170cea2c0f6b0592d21ed1785c5dec770",
+          "row_count": 2725655
+        },
+        {
+          "id": "00045",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00045-5c5f640c-2573-5c7e-b713-a08680266295-c000.zstd.parquet",
+          "size_bytes": 598170509,
+          "sha256": "8e2314e0db8b3715450a14ba1dfff0e02a63ddc915d1e39493aceed018c0f048",
+          "stac_item_sha256": "be8e12cf06e465d30e9138744a6e02bbecb1d35f4fa921f4b5efcb43c5a744f1",
+          "row_count": 2729305
+        },
+        {
+          "id": "00046",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00046-78a4109e-5c4f-50fd-bc5d-d9c5513125b8-c000.zstd.parquet",
+          "size_bytes": 715262017,
+          "sha256": "357864ca8cd48c76e269f1601908c62eaab231407d932277a0cbe5c92b2c86b5",
+          "stac_item_sha256": "29027de489df2bf147c57ca75d3830768465d4c1a71be96c552deb0ca5e5372d",
+          "row_count": 2660477
+        },
+        {
+          "id": "00047",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00047-1a4676f2-4788-5d54-9e57-642ad9344e36-c000.zstd.parquet",
+          "size_bytes": 588983900,
+          "sha256": "1ba06c59573fcf11438c81e612a5e4bb342276e03c7cb099e2b3617826bef37c",
+          "stac_item_sha256": "99f0761a13ad7384dd1e923632ec38a094b37585be7c22d199263ec4c664df2d",
+          "row_count": 2686384
+        },
+        {
+          "id": "00048",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00048-31e15175-245b-5af7-9760-8df87daf4e75-c000.zstd.parquet",
+          "size_bytes": 626045373,
+          "sha256": "9266bf45a01235e04f6072e4153aed1b27d3ffd09c7a9e4e7415dfa54408ce2f",
+          "stac_item_sha256": "228f5c3866867776d92f80889d97247ebae045fe9db6ebf1f09bfa4ebf627dfe",
+          "row_count": 2732176
+        },
+        {
+          "id": "00049",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00049-0b0652c6-3a63-5268-920a-0ba82ae552fb-c000.zstd.parquet",
+          "size_bytes": 572741080,
+          "sha256": "da9b032bf28f930b436f52d36b8ee20a623b4a14e9862c03c9be52903b0e5ce3",
+          "stac_item_sha256": "58af4aef6afd15fce5db2902abfad33955a0ec37a7fe6eb979dbc8896ac00390",
+          "row_count": 2749034
+        },
+        {
+          "id": "00050",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00050-e5a3ad35-e8dc-58f6-9a1f-1320bee1707d-c000.zstd.parquet",
+          "size_bytes": 559785168,
+          "sha256": "3c051f9cd19ddd90b076ed2e4f1c487da0bbb68cc76af1dcf4bf8289ecab68fe",
+          "stac_item_sha256": "7833876f86e8fd56c8a5a57ed852d296bb2be44b465499c279dc4662833a3b4c",
+          "row_count": 2739198
+        },
+        {
+          "id": "00051",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00051-474f4d23-4184-59ff-be7d-877c78265569-c000.zstd.parquet",
+          "size_bytes": 500844470,
+          "sha256": "9ae125aef9a2a46ea200ef0c3b1e3bd5a43ac83935641f7093ebffc248a86426",
+          "stac_item_sha256": "6a413483cc247de94353f9d3a72292d42e12bc50178864f9285a4e3e5b8d8e48",
+          "row_count": 2675464
+        },
+        {
+          "id": "00052",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00052-dd0e0ca9-73bf-5251-ae86-8ba531ef18f6-c000.zstd.parquet",
+          "size_bytes": 597275230,
+          "sha256": "98e51b874f1087b86b5a082eda87f433690f818f4648d5461947164e2c8222fa",
+          "stac_item_sha256": "6e2847a8b4bfda2be311f125723793a79a01d3d1a377a41a592b691b557c48f4",
+          "row_count": 2781800
+        },
+        {
+          "id": "00053",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00053-1aa1cc39-4c81-57fa-8325-063b3be3033d-c000.zstd.parquet",
+          "size_bytes": 643055031,
+          "sha256": "feba967f44dcba11b8348eec6e82e9c7d432071b8887ab6e654702a95168240a",
+          "stac_item_sha256": "056e698d8c57c70a8e33da24f9ecacc716d4fe8fe66f1feda454d97fd176efd9",
+          "row_count": 2783089
+        },
+        {
+          "id": "00054",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00054-375e6b9a-ce8f-56d3-8428-262a764c1f46-c000.zstd.parquet",
+          "size_bytes": 553629469,
+          "sha256": "9c545a2c667c89ed9bb99c2c030d0e4cc0e414fd053795f6c1696eef4e7577f1",
+          "stac_item_sha256": "f570ef4d71081e05910bce72dbb05d6cee2eebe4a7b0b3299597064da5d25e3d",
+          "row_count": 2785626
+        },
+        {
+          "id": "00055",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00055-58905760-066c-5e58-8c5e-152c33840431-c000.zstd.parquet",
+          "size_bytes": 587425456,
+          "sha256": "32a4dc63cdc38ead4db16545970bf9299c299a18154be1f3fefbaee791144c17",
+          "stac_item_sha256": "755ce335598cfb934706247da49bc1fdf9bd9848753f6f100fb56f1c76bb1953",
+          "row_count": 2838930
+        },
+        {
+          "id": "00056",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00056-7b54f4af-6d66-579b-9264-3569024ca93c-c000.zstd.parquet",
+          "size_bytes": 698899339,
+          "sha256": "cebd89111e0387fb5d1787be2498354aab73d92e73eea2cbe18221dbbdcce088",
+          "stac_item_sha256": "bad172e1ad3592b616760473bd3e532a94b7eb062d58f56b3940d59a935b529d",
+          "row_count": 2780221
+        },
+        {
+          "id": "00057",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00057-bbc12e89-ee25-575f-8f60-55a6d91e6e07-c000.zstd.parquet",
+          "size_bytes": 588186875,
+          "sha256": "f651db743be2d5b74389e8e89a5de5bfcb076dc133b1b779f833ce7419e6855f",
+          "stac_item_sha256": "65a44fc2061a26a301c30793ca5325c29abc941cc86a91c2b8a6e3ddf6d11d7c",
+          "row_count": 2851649
+        },
+        {
+          "id": "00058",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00058-9d57fe17-e200-5d55-91e5-aa5b2e1288fd-c000.zstd.parquet",
+          "size_bytes": 708274292,
+          "sha256": "8127ec36cba05adabc81a3f0278e918d7c6b9f45d0d623f6350bfea58ff7200c",
+          "stac_item_sha256": "78da679a816e53bd5a89fab7834a06785aa370c1cbe70d51c7906380eb33e124",
+          "row_count": 2745135
+        },
+        {
+          "id": "00059",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00059-77d47a28-130d-5e73-83be-354aa0fd72b9-c000.zstd.parquet",
+          "size_bytes": 579136585,
+          "sha256": "0ecf6e5527b7e05c6f423db2e5504465440f3f65568d5381855d724e25629d66",
+          "stac_item_sha256": "bf63d60d28831d83609b02141bbee653516d33a44f4a9224215105c0d01cc5ff",
+          "row_count": 2781144
+        },
+        {
+          "id": "00060",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00060-44dcfed9-8925-5793-8846-455553dcc280-c000.zstd.parquet",
+          "size_bytes": 545201114,
+          "sha256": "683f19939849dd234259696f50d1f99f3970edbae137bb364bf12b101262f85f",
+          "stac_item_sha256": "8c7020718778694b8970ff0b110ea913f16dc94815bab19442fc733b58d17759",
+          "row_count": 2746339
+        },
+        {
+          "id": "00061",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00061-292e7ddc-1670-5bb6-a058-675d68eec454-c000.zstd.parquet",
+          "size_bytes": 584062772,
+          "sha256": "101712b12f539ae4faf10ce183b27bb2bf982d34cd93e405f5b0f0a2bb43e3db",
+          "stac_item_sha256": "055c6c7392a4f6f53eb641ab2c8bde1cb25e5090701cdbfbd826208522e5db6b",
+          "row_count": 2766338
+        },
+        {
+          "id": "00062",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00062-b889ffc6-d349-51e7-8ba5-a6847a8992a3-c000.zstd.parquet",
+          "size_bytes": 525342392,
+          "sha256": "21fe02d5ba9548944c0e61da2d4c5c36e9edbdaccb47acd75331802fd9c0fe8e",
+          "stac_item_sha256": "0ee5dcaea4feda78145884725f16094ebc85530714d984fb4c752cbf6d7aa20f",
+          "row_count": 2762757
+        },
+        {
+          "id": "00063",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00063-9e2d4d94-3376-51e4-a49a-c324ea3082a4-c000.zstd.parquet",
+          "size_bytes": 732822705,
+          "sha256": "a7ddd360adc2df93416b6e3028ad3f426c62406a3ea704b82e27c45a321b2194",
+          "stac_item_sha256": "2f036360d3d67bb953e58bb9f7d847469a9d59f11736187860c99f8f5b6b579a",
+          "row_count": 2763866
+        },
+        {
+          "id": "00064",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00064-87099d47-3c80-559f-812d-95b4e16db1be-c000.zstd.parquet",
+          "size_bytes": 607445689,
+          "sha256": "532c8d00c879ae510db72d09c785859840272afbb6462a01e7698832590a5464",
+          "stac_item_sha256": "22c924d94299834f0bed4b8d4615cb58aa0337ed4f57b380656fe34a31d2566d",
+          "row_count": 2831037
+        },
+        {
+          "id": "00065",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00065-0961cb8e-cc47-5a8b-b2aa-187206522dc1-c000.zstd.parquet",
+          "size_bytes": 762623621,
+          "sha256": "3f4f478da4626ce2e6938ab35b9b0d8d1b285503aa206f116a3818fe16f600b1",
+          "stac_item_sha256": "0aba0513cfd9c3c8d0e12788eca1f8fd4ad11ff135e291f45d6a6082933edb4a",
+          "row_count": 2817202
+        },
+        {
+          "id": "00066",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00066-e2a7a6e9-a01a-5487-a828-3a4e673e8277-c000.zstd.parquet",
+          "size_bytes": 827862901,
+          "sha256": "17ddc769873259fecc37247fe0fe6bde1d6acc84f89dcc7db0074f33b029abd0",
+          "stac_item_sha256": "f76da720db1a1f00929216aab3e64e616cc8c247a9779eb510e744b0dddaa6cd",
+          "row_count": 2826522
+        },
+        {
+          "id": "00067",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00067-c706bb19-0a0c-58bb-b729-c2af494d5d9f-c000.zstd.parquet",
+          "size_bytes": 806743684,
+          "sha256": "5fc65b2f07e9f37ccf9a2869643cad8f6fc43f37d0b0077414c633b0c05ffcf9",
+          "stac_item_sha256": "d95caa3c7089729c340b564cd80864930be33b0c545002de75d37a1df7bf7350",
+          "row_count": 2795222
+        },
+        {
+          "id": "00068",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00068-a2f2eb71-cb85-587f-9345-afd157612f2b-c000.zstd.parquet",
+          "size_bytes": 718137401,
+          "sha256": "1bc2503df24fa6ff06749d131313570fdb08b0aaa1841624de7faf108df577fd",
+          "stac_item_sha256": "6b1f65a8d6c788d9c05aa19da7215808aa8645d8ff5c99f81c3c344c4e333dfd",
+          "row_count": 2745230
+        },
+        {
+          "id": "00069",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00069-13f2a9e2-f5f9-5acb-a59d-51b1d0d28677-c000.zstd.parquet",
+          "size_bytes": 523336512,
+          "sha256": "a3b9d06659bfa2ac110dc78c66ab7fb394e775cd47c3d014cf5f277b1409ac45",
+          "stac_item_sha256": "998f165ad1ba399026af6271673a3123e97b8d7f35ecc87398fea152f59a25b2",
+          "row_count": 2740242
+        },
+        {
+          "id": "00070",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00070-073aeea5-9786-54fb-a12e-8e5b8f3d1ca0-c000.zstd.parquet",
+          "size_bytes": 548927870,
+          "sha256": "1c877dab08e084c7a644fed17a9d5ee91059b19bc6e0fd92d197f8592751bd2f",
+          "stac_item_sha256": "eb5e7cc27a8ce176e57ac60d241705d15426dce64fc293d4baa54a943293974c",
+          "row_count": 2737799
+        },
+        {
+          "id": "00071",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00071-75646a5f-a6a6-5642-a02c-248c29d5a821-c000.zstd.parquet",
+          "size_bytes": 481953993,
+          "sha256": "e3d6089f2b3da5287d458c1ec59b11c003aff7d3bf7da53f7c9ae7b65b53ad75",
+          "stac_item_sha256": "cb0be89630636f250c03474f368a2de7a65e2fb1e3caf5cf6c6467febec97803",
+          "row_count": 2733990
+        },
+        {
+          "id": "00072",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00072-7e6f4ddb-c283-522e-b947-5ad263e740b7-c000.zstd.parquet",
+          "size_bytes": 609606681,
+          "sha256": "bffa3e09bc308474872b56075da5ae0b0638b5fb09681ffa4877e19d09918a23",
+          "stac_item_sha256": "51942401550a10028d70474828d8c8541ba9109f6815a42672d9a1dc4ab60923",
+          "row_count": 2766255
+        },
+        {
+          "id": "00073",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00073-fd7444c9-97ef-5e3a-9852-07799c45b6fe-c000.zstd.parquet",
+          "size_bytes": 390350194,
+          "sha256": "c8ab221a1ff280e34539b2f62655f12b6aba7fe2a61120642b957e5bda96f405",
+          "stac_item_sha256": "8f177913d785526637f56ea3e2666ecb67676a3c497dc34eda9aab97800be553",
+          "row_count": 2809988
+        },
+        {
+          "id": "00074",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00074-75796ddf-6e90-5234-a33f-b8df9651ee3d-c000.zstd.parquet",
+          "size_bytes": 429684990,
+          "sha256": "eb29719aab9b68b08f3de8ea4aad642604a233418d61c12352936c81aaea67d2",
+          "stac_item_sha256": "86e41e950e67c5e809fcec8de7532cd2f1197a9dd833378a5f3b742982c29568",
+          "row_count": 2786328
+        },
+        {
+          "id": "00075",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00075-5398b4ac-6ce6-589d-9f66-cde9beed5f7e-c000.zstd.parquet",
+          "size_bytes": 494407154,
+          "sha256": "cc50a3488a5dc4bc5cbbe6950eb7a0fc17c59e557c1babaeffe34454a5bdfce5",
+          "stac_item_sha256": "1d3a7c6d20491a6506004c9e4a697dd5bb3c185129a33391325bc74d6af9ef58",
+          "row_count": 2779523
+        },
+        {
+          "id": "00076",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00076-d7fe928e-4f5a-5969-9573-77c986d1e33d-c000.zstd.parquet",
+          "size_bytes": 356738733,
+          "sha256": "ceed489cee938eaac91de37b165f183874fb02a4e92f84f5f0d15daf262d9ef7",
+          "stac_item_sha256": "6f619cefff445ff632af960b14e991d02bfb87a6fe5e090923e45f49f1f31547",
+          "row_count": 2787717
+        },
+        {
+          "id": "00077",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00077-024394bf-6bea-5aaa-821a-0b5247428857-c000.zstd.parquet",
+          "size_bytes": 397152464,
+          "sha256": "10947dabeca977efeedefc9741f939b08871a559840c2a1a1aa92a570cae6e45",
+          "stac_item_sha256": "5634e11b5683f43a17e26d9e60e0a31c738b2e37a8713b95e65a3d079756f8d4",
+          "row_count": 2773047
+        },
+        {
+          "id": "00078",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00078-d17b8570-a8a2-5f93-b8fd-6400741a5ba0-c000.zstd.parquet",
+          "size_bytes": 432696158,
+          "sha256": "a229a719df66356309233002c3dc0b033539bb4ac91b38b6f2993ec9e921c11a",
+          "stac_item_sha256": "1e169e799d2d9e0d5b21f62e5cf9e352b2fa7af105fde0fcbfd5b387e1237a93",
+          "row_count": 2752462
+        },
+        {
+          "id": "00079",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00079-dee8a7a0-6982-5c07-af73-0579ef989977-c000.zstd.parquet",
+          "size_bytes": 471680305,
+          "sha256": "6b00bb224622b87b4cd9b47f53dcdc60a340a31c7e3f9c5e0757e04aa964c9c2",
+          "stac_item_sha256": "a59f5e49ac705898c51458b1316c3c8d084192a4b5bf3e5036c7ce17c2b3cbb8",
+          "row_count": 2735334
+        },
+        {
+          "id": "00080",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00080-45e17fb8-5b63-5718-a1e2-38625d28860d-c000.zstd.parquet",
+          "size_bytes": 681048427,
+          "sha256": "50caf9420dd1ed23172164320efbea9273d81ccf9ce8671fba87221684afc0da",
+          "stac_item_sha256": "b4881d397c56b49fdb812d7c9ad6ccc656d651c1e96f34447d9b433f86698dd9",
+          "row_count": 2730467
+        },
+        {
+          "id": "00081",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00081-b9fdb8b6-88ca-5292-9d34-c7125238ed8e-c000.zstd.parquet",
+          "size_bytes": 672956382,
+          "sha256": "52f618535b560a83d1094a4ada33e6ef27ce3d79cf754f1d0a68cc9136d6326e",
+          "stac_item_sha256": "f074516248f09f5793ece09b865c0f9cda440b455bd9de83fe69d3c6d3814f31",
+          "row_count": 2741552
+        },
+        {
+          "id": "00082",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00082-048e6dd7-0ff4-5c81-a8d9-0217a5f6c57d-c000.zstd.parquet",
+          "size_bytes": 724086218,
+          "sha256": "4d0881d99e9a87743d2cd4b96c4247520e3f974d34f1ceb8c04906006565b3c3",
+          "stac_item_sha256": "6584485663fb43bd6952c27e227f8d548dba6f9c26ba4dd8d66c96c21d1036d0",
+          "row_count": 2732851
+        },
+        {
+          "id": "00083",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00083-ea10ec98-b363-56d2-b050-a34ccbfd15f8-c000.zstd.parquet",
+          "size_bytes": 660029166,
+          "sha256": "e67136264157c32dec8663270ffead7f2f839f09de517bc9356282409a224949",
+          "stac_item_sha256": "0245996abfbd62743dfeccb3120acff7ada95dea90b339a245b0ae3a3e156a69",
+          "row_count": 2734494
+        },
+        {
+          "id": "00084",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00084-a0cfdfca-afe9-51a3-81a5-cf0a75971404-c000.zstd.parquet",
+          "size_bytes": 601396305,
+          "sha256": "875123816c89cafc9347cd21a932e5994b09ec2d1d0fcb00a2732141d2836fbe",
+          "stac_item_sha256": "fac715f653709d46b7feaac1c203913003c4901ae187a9444ef8796844c673d4",
+          "row_count": 2804324
+        },
+        {
+          "id": "00085",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00085-367244e6-ad8f-5a49-8877-6b76682db11f-c000.zstd.parquet",
+          "size_bytes": 581983653,
+          "sha256": "c5c2fdb57868cbc45e92d9fec2e7a9345d236d9f070fac1d4ad5f540db07bab8",
+          "stac_item_sha256": "65413b30d7952051179abba13b1df9578e7e6ada3b2c6f3fac30bb9a6d847626",
+          "row_count": 2752301
+        },
+        {
+          "id": "00086",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00086-64449498-4e5b-51fa-853b-8de63e5d471a-c000.zstd.parquet",
+          "size_bytes": 597129029,
+          "sha256": "97cb5295755bff9e0f8e9a7029513d38d153e8358625f1fa169b2866434f52d9",
+          "stac_item_sha256": "c2770672db5dd679962eb014f07ad13824e088b9431883a5264ccc440340030b",
+          "row_count": 2759214
+        },
+        {
+          "id": "00087",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00087-e5784fb8-03eb-55f7-b555-ebca13521218-c000.zstd.parquet",
+          "size_bytes": 737248492,
+          "sha256": "1ea222f76cc0658d5a09c2c38c97bf06afb1ca147e3e58068c1f4729970fe4d8",
+          "stac_item_sha256": "39b48f75fd467184ecdb2a46536853ee579e9f8a6a13f67c2b3113b2639dac54",
+          "row_count": 2756033
+        },
+        {
+          "id": "00088",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00088-d25d865d-80de-5e57-8699-b3e11971a3df-c000.zstd.parquet",
+          "size_bytes": 586789865,
+          "sha256": "371df5649cc66bca3afbbed21867c1431309031719376bdfdbe235c8e449d8d4",
+          "stac_item_sha256": "bc69874c186760ab7b8a973deffbad5cd52f519abe490c765ebf5c2b46099f82",
+          "row_count": 2770670
+        },
+        {
+          "id": "00089",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00089-c3e06f34-f934-54b5-b986-e8410f95249d-c000.zstd.parquet",
+          "size_bytes": 515320406,
+          "sha256": "d4178eca194b4c0d882079a62baa9746302d6b0083cb4f801ccfff841a729889",
+          "stac_item_sha256": "04475a8858cc841e07eebe45c211adac539095d965f7cce6832e23147e22f1e9",
+          "row_count": 2765508
+        },
+        {
+          "id": "00090",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00090-494cb0b3-db3c-57a9-baa2-a0d3f3dd88c5-c000.zstd.parquet",
+          "size_bytes": 585184824,
+          "sha256": "a344630f6dee6094e9330a8e3c08178650204c56da3bc5d10111728dc1dfb60d",
+          "stac_item_sha256": "700194d90894eb07627e81e6123de8475ab2100c4e7b4dd39762efe02a487f0a",
+          "row_count": 2786257
+        },
+        {
+          "id": "00091",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00091-79cdc718-2c6f-5f08-8011-29deaac167f9-c000.zstd.parquet",
+          "size_bytes": 670539587,
+          "sha256": "08c363a1fff9e72d7093833556dcaa7de2220eea8e27ce5b0e7e32f69ffb922a",
+          "stac_item_sha256": "4100012139bfb6b012ccf1133f039b064aa4ed31b4e56650c6136623f764d66b",
+          "row_count": 2802856
+        },
+        {
+          "id": "00092",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00092-eea507a1-f9bb-57b0-b74f-4691fc973ac9-c000.zstd.parquet",
+          "size_bytes": 594302618,
+          "sha256": "bd5347bc6e615a533fcd921353d6dda76ef8e03be00adcf41232b37c80fae712",
+          "stac_item_sha256": "d69169c76831c3b68a9ba45ab4952357dd526efc844c4fab9460e18686593699",
+          "row_count": 2794699
+        },
+        {
+          "id": "00093",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00093-733c3ec3-78c0-5445-b7b1-c83f93822e6b-c000.zstd.parquet",
+          "size_bytes": 461010048,
+          "sha256": "d869238d1f07d216aa95bfe0f5a6ceb07e53c0a898e256ea8b702453966d6064",
+          "stac_item_sha256": "f36883f64dadf0c12c1d84375dc7f3c11fb19149a40c675eec10c467b46bacf7",
+          "row_count": 2771894
+        },
+        {
+          "id": "00094",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00094-4f0f3072-338f-5c99-b649-c04f1af2ec03-c000.zstd.parquet",
+          "size_bytes": 563984823,
+          "sha256": "1f0401c56cf1388743e40bf6788ae1a80617efb48f8f454ae49edca617f6d481",
+          "stac_item_sha256": "fac4779fb669abe1a6bba829b5deb927b759d00dfc27c71b39374af6652128ae",
+          "row_count": 2728252
+        },
+        {
+          "id": "00095",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00095-bf122b82-3e60-5e75-a3e8-7b53c9989496-c000.zstd.parquet",
+          "size_bytes": 564833087,
+          "sha256": "368c1cf953462ec273a8cc5bec21d90e4c15850f6729e32b2ab0b36922353e80",
+          "stac_item_sha256": "431cca6a1212f7b0f930c784124d2fc0f960f6541790b1c57d7091bff0ad0b09",
+          "row_count": 2731874
+        },
+        {
+          "id": "00096",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00096-8d3d86fb-dac6-5e5e-b191-ffe000ff8a59-c000.zstd.parquet",
+          "size_bytes": 434843341,
+          "sha256": "518bd20c5ab74d96a5467d63e967de2f1182706fb44b1310baebd751dc7d049d",
+          "stac_item_sha256": "e8e55a047c8d0b00d02f3399b5f7cd3a78a26b1710988d59ef5d22f918b0491a",
+          "row_count": 2789011
+        },
+        {
+          "id": "00097",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00097-d4510bd6-1752-5f6c-9839-4138f0d6d8e1-c000.zstd.parquet",
+          "size_bytes": 491541335,
+          "sha256": "02ade91ed7564d873b90bc1310185b0cbee32d338d5507607e52f184ee3ff5d6",
+          "stac_item_sha256": "ee2ce8a810b97744133ac4b2c92634af8cd418913f3fd1fcdbf743bae70bb4b0",
+          "row_count": 2774817
+        },
+        {
+          "id": "00098",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00098-c5f802ab-703b-58f2-bdbf-076a576161d2-c000.zstd.parquet",
+          "size_bytes": 428116090,
+          "sha256": "57d4b013e12d90f89a19d9c2b12f8b317b5296886aa84805c15dfd5e952a36df",
+          "stac_item_sha256": "62ee6cac41f4bd5a39714a962da292c6c8d1bd2a84f3b0caa0d913ebc3b9056f",
+          "row_count": 2763365
+        },
+        {
+          "id": "00099",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00099-3d0d9b1f-e139-5c12-8329-323a5d4a4db3-c000.zstd.parquet",
+          "size_bytes": 488817900,
+          "sha256": "60daecf746f785db95f7b8a219b6b4d3acedaf1d2de513e325a5dbe6611d4951",
+          "stac_item_sha256": "3113796eaeaa2aa55fff9657accef461611bf523d6e42686bad5b25cf1f8af30",
+          "row_count": 2795292
+        },
+        {
+          "id": "00100",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00100-b45160d7-d4f6-5a1a-9f97-e955525ae4cd-c000.zstd.parquet",
+          "size_bytes": 682490438,
+          "sha256": "c960175054a9586ae6c81bf7872ce306fae0abe4c56c7895abea80b896b7f1bf",
+          "stac_item_sha256": "bce1ab214e6aceb3df59ab1278b2e78eb049db609111df200755d1210e06e80a",
+          "row_count": 2740844
+        },
+        {
+          "id": "00101",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00101-2383ce11-aede-5a2c-9caf-e20fb557dfd3-c000.zstd.parquet",
+          "size_bytes": 659343420,
+          "sha256": "877b89520e0dcd6c56b89c0b97e8accd16ff7966c006ed95cd519fe2206051c3",
+          "stac_item_sha256": "cc8252069f333c4344bc27555a93a003822ddd2198484da34217e0a14781b8b7",
+          "row_count": 2767722
+        },
+        {
+          "id": "00102",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00102-5a43cf92-6cea-5b90-a29c-d4073bbdb9e5-c000.zstd.parquet",
+          "size_bytes": 415462303,
+          "sha256": "8d43ae7387da2f70d0c4590f6edcb3711a2588c673bf1754ce24330143082d3b",
+          "stac_item_sha256": "3fc73a48b7da298b285356ed46b5ab0e80b65c202d02898ae63ea95b09c90f8c",
+          "row_count": 2756538
+        },
+        {
+          "id": "00103",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00103-69625752-dab6-5289-be07-b74f14ba232d-c000.zstd.parquet",
+          "size_bytes": 636003773,
+          "sha256": "53e11448b14e29bc94dc957b07e4d48e44563889a75f5bebc7ff8c6a9c073876",
+          "stac_item_sha256": "512408cbe9eef9ed10b8e43b27313d75dc106810a0d2a366c878a78a54f240c1",
+          "row_count": 2758225
+        },
+        {
+          "id": "00104",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00104-249d65ee-260a-5239-a5da-2037df2669da-c000.zstd.parquet",
+          "size_bytes": 446945930,
+          "sha256": "076ea28ee49dcfc651cfd7577ff87a1abb823488cc867252f136ab0c474eb0cd",
+          "stac_item_sha256": "42a6692ca39180d4184d97137a4ca0e999cdd18505b9ab6e047b98cc43a78e5e",
+          "row_count": 2747564
+        },
+        {
+          "id": "00105",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00105-1a646547-65c4-5e58-9833-88b2e9fb924e-c000.zstd.parquet",
+          "size_bytes": 445066836,
+          "sha256": "cefe56e0d23d3dc7c095c464f001c4ad2eea864d01bccaf06fc55d2c33ada0a2",
+          "stac_item_sha256": "c6b2e8911550e8061b4e0bd996944e9efeea02d3cb0faab69e34eeea5b162603",
+          "row_count": 2736717
+        },
+        {
+          "id": "00106",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00106-3a6c1af4-7e23-53a1-b8cd-ba286b208a8a-c000.zstd.parquet",
+          "size_bytes": 402760472,
+          "sha256": "40edae98d0162a7cf494a0ff5e16c3206fcf684e33d695fd1a540f6e7ce68d49",
+          "stac_item_sha256": "a5d991a0996d44302caca69d58cfdcb88c3b04ed8c6484decec7c0789dafa83d",
+          "row_count": 2701008
+        },
+        {
+          "id": "00107",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00107-e7e62c8a-72bf-5b10-af7c-f87afb38e7c0-c000.zstd.parquet",
+          "size_bytes": 543562072,
+          "sha256": "3ecbe78b569b783f316f0377f07f6d62fda8a3a641533db23b505be8ce08ed4a",
+          "stac_item_sha256": "eefc82c586a908557329e951317035796b3b7963e23a0f42f9551bd4a81ccacd",
+          "row_count": 2754281
+        },
+        {
+          "id": "00108",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00108-88382720-030e-5feb-a6b2-5191a05471bf-c000.zstd.parquet",
+          "size_bytes": 443790069,
+          "sha256": "d6f034d524f6e454da0f83d11b92d4733240be4f88a448448c38515fd20c8f70",
+          "stac_item_sha256": "2acccf54fce8f749713991ff44d7a8854d12aa2922f991effd14bbb5e1375ea3",
+          "row_count": 2807437
+        },
+        {
+          "id": "00109",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00109-d760f789-d055-5200-bea8-5d955f5fd16d-c000.zstd.parquet",
+          "size_bytes": 587702072,
+          "sha256": "f4c4182c458ba23f64c7b97c1b47b6a20b00d00b7ab01dd0ed8148d3f3ffca41",
+          "stac_item_sha256": "c6762374aedbfab15d97f4af9c469526cd85fa39915c162e627290496b5937ee",
+          "row_count": 2772870
+        },
+        {
+          "id": "00110",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00110-569a23c0-7713-59e0-839d-f9bad7dab6f3-c000.zstd.parquet",
+          "size_bytes": 462066213,
+          "sha256": "62a278945f8160a660c261db50548eea3cd9abd75af50ede4e1358b19ec7313d",
+          "stac_item_sha256": "3167386df7afee11343b8231848cf9f36ad12ba49534fca045a0cb1daa3df0fd",
+          "row_count": 2769704
+        },
+        {
+          "id": "00111",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00111-15ca8b46-6dcc-5300-ade0-3f10e6fedab5-c000.zstd.parquet",
+          "size_bytes": 493818830,
+          "sha256": "a62699db731a07ea89e91246833eea5f89aba46d8b61beff9052cc0d8f1480ce",
+          "stac_item_sha256": "2669e391a3b6c232b4d969e2b7ee4c5396c983e22562a0d122b5d30ef11cf64c",
+          "row_count": 2789277
+        },
+        {
+          "id": "00112",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00112-c067ac11-ac65-5c24-a596-7a373ea2536f-c000.zstd.parquet",
+          "size_bytes": 474977679,
+          "sha256": "6a72193e8881f303fa924d521025bd31ef297ebc492cf12dd8a85acd022f3ab7",
+          "stac_item_sha256": "34898ed1086d38c847cb473e52d448222d078197f121374f46298b598b1be19c",
+          "row_count": 2718408
+        },
+        {
+          "id": "00113",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00113-25c647ba-b160-518c-b6dd-7114aaee4d8a-c000.zstd.parquet",
+          "size_bytes": 565761058,
+          "sha256": "2650f8b976ae87a9eafbd244d378f01176727dc37595cacc97921533435360db",
+          "stac_item_sha256": "a9255543a6f820e3379da88f7c42a23b100c0c0dea21bda97167807e149fdf97",
+          "row_count": 2733462
+        },
+        {
+          "id": "00114",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00114-009b9bd2-0f02-5a57-b81b-a475ded55d1c-c000.zstd.parquet",
+          "size_bytes": 631125142,
+          "sha256": "7e398d7fd57fa0542a6117dfcaa732a61d70acc0ab5d2c6f0d74bdfae27a4f41",
+          "stac_item_sha256": "f32da3ada80455659e3d21669793ebcb80bf78951e116e94f98fdc74ea381a5e",
+          "row_count": 2772883
+        },
+        {
+          "id": "00115",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00115-33a4433b-00a0-5493-bdf6-0486bd2f1af8-c000.zstd.parquet",
+          "size_bytes": 761139242,
+          "sha256": "acd9d689d326d23f208dbcc47c967ef019b9f3a650849cbe7799020703039c45",
+          "stac_item_sha256": "27e56691609319366f23df1021862e346f3e45d59919b6460040428ca5ad7e71",
+          "row_count": 2750974
+        },
+        {
+          "id": "00116",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00116-1ee3d43c-0010-518a-b732-4de672639c52-c000.zstd.parquet",
+          "size_bytes": 401111794,
+          "sha256": "d5cfaba7d129ce1c15ffd624ea4db917b0e6230b01cf49129136a1a7730c9513",
+          "stac_item_sha256": "ba339d0bc2d9a8be9f98949eae3936797e81d789d5410e24145004d9a2990795",
+          "row_count": 2739648
+        },
+        {
+          "id": "00117",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00117-68d47709-b8b7-5bd0-9498-947dc292a9e3-c000.zstd.parquet",
+          "size_bytes": 632851181,
+          "sha256": "67f94e482aa35ddb2a987bc57babb8ca85d203c674bfc9ad0c7d5e20474ffed2",
+          "stac_item_sha256": "dba2b47a00bbf82c5f50ed063b5007d9c9f57db00cd4992fa69c40683598e3a9",
+          "row_count": 2759484
+        },
+        {
+          "id": "00118",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00118-cf05c4d7-4d47-5394-89ec-f91db67a62de-c000.zstd.parquet",
+          "size_bytes": 501356344,
+          "sha256": "1460e8d5a95dc016657dbe2903e7fed147631c5ece64cbddbcd0884a373324f5",
+          "stac_item_sha256": "3064d3387103949069f9b10cb0fa26a338c8f0d2eece61b77d7a773bc719e275",
+          "row_count": 2776077
+        },
+        {
+          "id": "00119",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00119-77af8614-1481-5eb9-87c0-eccb182238d9-c000.zstd.parquet",
+          "size_bytes": 588840783,
+          "sha256": "2f2037b116546ec76120b82a821a0454824878a25cb14704edc50e725b293f6e",
+          "stac_item_sha256": "b43d40d6d66eb7840e47f6c262b559d683a6c390ffb0bd72a18ff6ac3c8417fa",
+          "row_count": 2722740
+        },
+        {
+          "id": "00120",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00120-7d3c0de7-c3a4-5c5a-baad-4fcbb32ed3dd-c000.zstd.parquet",
+          "size_bytes": 515224681,
+          "sha256": "a3de73efd2f4c3d79ec62d1ed357248ddc7c21e7bc2c14fe23ca6a39995a476f",
+          "stac_item_sha256": "80680f89c27a429667d6ae6797d8b2693745aac171dd5f3502511ecb17ed5604",
+          "row_count": 2786758
+        },
+        {
+          "id": "00121",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00121-b06f7429-b33a-5e83-b796-2e947dc84417-c000.zstd.parquet",
+          "size_bytes": 510968445,
+          "sha256": "947930fa64c01d836970c3c4e63970ab5ec8e4bbf3e124bbadecd7fbef8a9f77",
+          "stac_item_sha256": "a7235bb9e0476968ad89ab3ad258e52f60cb279d984e6968f66223e2716ad5a1",
+          "row_count": 2796779
+        },
+        {
+          "id": "00122",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00122-e88d299f-732a-552b-b50e-e9ac85f9236c-c000.zstd.parquet",
+          "size_bytes": 511586492,
+          "sha256": "8b3c19979c9037ab3af3e72be0fbe534ba23d8fd9770e2d4c39ee403f1fbc0f7",
+          "stac_item_sha256": "2dea6d916108084acc5a7dceedf0e9450155f6cb2681e8d7372d688dadf4b2dd",
+          "row_count": 2775898
+        },
+        {
+          "id": "00123",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00123-26765a5f-c0a9-598b-9834-9e04aac1c699-c000.zstd.parquet",
+          "size_bytes": 495705485,
+          "sha256": "e76f40c98a806b25fb22085d75fe2bf9a4fb12670409c106b8773f63b7ee5095",
+          "stac_item_sha256": "3dad9de02480a68e746a6fa0a047aafb15735f77792de7677bb7e3e8e055690b",
+          "row_count": 2765076
+        },
+        {
+          "id": "00124",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00124-0b06fb0c-fbfb-5292-9b6a-51c563311c1b-c000.zstd.parquet",
+          "size_bytes": 457405287,
+          "sha256": "c6b110d66252c5ecc4665fcbe9a79780c352233f598de10372a942dfb0d76ffa",
+          "stac_item_sha256": "e1a7851e1fb5e2436f9b7e5d53992bc0ea4cc760a7da4fa7a222723b8c99342a",
+          "row_count": 2753723
+        },
+        {
+          "id": "00125",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00125-0c8c7329-f006-57bd-9fe1-3c34802f28d3-c000.zstd.parquet",
+          "size_bytes": 400445497,
+          "sha256": "eea4ac5761276c821803cc251a3e10422ed23ecbb435a897d55f7e37ce1c48eb",
+          "stac_item_sha256": "0e52a6e401f71e6050816f7a51ccfad66043b85f031f6ef0888f6dbaf15012d9",
+          "row_count": 2728290
+        },
+        {
+          "id": "00126",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00126-c0c0aeb7-2664-501e-8246-8ab14953c7de-c000.zstd.parquet",
+          "size_bytes": 453947291,
+          "sha256": "d42c8948e9537db46bf8e55f0b76b22df9814155972ee90c3e1cae198cd01b87",
+          "stac_item_sha256": "20463f35a7da9c5cd612ea57680910d611096238fa4a381bc474c174ff3dedb0",
+          "row_count": 2753929
+        },
+        {
+          "id": "00127",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00127-35fa2840-90de-5749-9573-27938cac1c1c-c000.zstd.parquet",
+          "size_bytes": 513050508,
+          "sha256": "1865bd73b381d1245510d6302a0660182f220b90bfa8d39145748a659ca472db",
+          "stac_item_sha256": "a87225cad75ff9561d7d9c63d766653f48b8c47c497499540a5adf5c8bc1fccb",
+          "row_count": 2799565
+        }
+      ]
+    },
+    "connector": {
+      "collection_url": "https://stac.overturemaps.org/2026-11-18.0/transportation/connector/collection.json",
+      "collection_sha256": "9a6513eb1954101def1612b107134294162790e8f9d746c962f55e5c53ed7e5d",
+      "row_count": 425897510,
+      "files": [
+        {
+          "id": "00000",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00000-823eff93-1500-536f-97b1-59cb7ff8bd51-c000.zstd.parquet",
+          "size_bytes": 795460968,
+          "sha256": "dfc37e325acb9d8aa1c882e7ef117c20b3df2072c6ca133ae022f05c14bed7fd",
+          "stac_item_sha256": "268ea1f090c7adf408bdf2a54229e04d2cc1089fcb3309423df04e244f252bbd",
+          "row_count": 13446291
+        },
+        {
+          "id": "00001",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00001-894aef9e-8a24-590a-99c2-5ef9467517ad-c000.zstd.parquet",
+          "size_bytes": 773268219,
+          "sha256": "ba1773ddc358fa901acc44b024ed15c1aa41c5fc3121ea7fd07db432ce614b08",
+          "stac_item_sha256": "05d3f1f6318d2a49be6c934ca896c4b7e343ea025b294b2c8b49c530c7630110",
+          "row_count": 13455866
+        },
+        {
+          "id": "00002",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00002-5ad4cb30-47e9-5d5d-9030-d453e7e190f5-c000.zstd.parquet",
+          "size_bytes": 749719961,
+          "sha256": "906e7203040601835434bd60059247334dde3ac2bf92c432e19b3fb6ad205855",
+          "stac_item_sha256": "2b2103a71741bdadc6fc6ab11efbd92fd48a24b5596f84b6ed8a001977a142d1",
+          "row_count": 13402905
+        },
+        {
+          "id": "00003",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00003-a9f747d9-e0aa-5424-9dcf-d58f95d96e5b-c000.zstd.parquet",
+          "size_bytes": 769288793,
+          "sha256": "6eef9eb8e2ae9829eafc0c9b87b5982d76aa72afa7761c32f01b9a0c1f24733a",
+          "stac_item_sha256": "e15ae90dcce2f1383d0fb5b909846383ed3c86cb5475463bdfd78f630d7d0494",
+          "row_count": 13387846
+        },
+        {
+          "id": "00004",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00004-2fac5c9f-f35b-5890-b5bb-790631aa1a1c-c000.zstd.parquet",
+          "size_bytes": 760112091,
+          "sha256": "f8d89c3e82a39b4f39426e29336f1bb6a294058b9e533513fbbf5fe65bd53317",
+          "stac_item_sha256": "818bbf434bf46da64ac6e86ea41d58e7e845ab5d5e516ba5b12c87ee876f5663",
+          "row_count": 13362580
+        },
+        {
+          "id": "00005",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00005-d3b7a78e-cdac-5a33-aec5-6a432f2a71a9-c000.zstd.parquet",
+          "size_bytes": 756822998,
+          "sha256": "e61d1b6c7a9f4b3221fe6fe7332a312c4f22670c020c072c13a96b0680df4300",
+          "stac_item_sha256": "8cfae7421aac8935278cc3d3304fe57212931ce146b082a95899bc9bc516cc91",
+          "row_count": 13375292
+        },
+        {
+          "id": "00006",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00006-7c8ac434-14bd-5a00-8a21-687a3bd47385-c000.zstd.parquet",
+          "size_bytes": 753884596,
+          "sha256": "8aa0a90ee9abdd176c262b99ce02a1c8fe4f2cffbbf0a594c62921fde0b90cd0",
+          "stac_item_sha256": "127ae0724475ae27640fd68ceb139b431ea65a0fc705fd69851c16bf2b477ac0",
+          "row_count": 13387718
+        },
+        {
+          "id": "00007",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00007-83ea7f8b-22b7-5f39-9e2f-69f751578c50-c000.zstd.parquet",
+          "size_bytes": 749866127,
+          "sha256": "1eb9a72e2e03b9d3f5d32e93219c94e8a775fcbf53a5156ba597954ac5bae64d",
+          "stac_item_sha256": "e351ecd6e7661108cb58cfdd160b0743b5e09dc55244e0272f2e66078fa7410c",
+          "row_count": 13342379
+        },
+        {
+          "id": "00008",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00008-7d9a1bb6-f5e9-5a77-8b7d-35802fa41467-c000.zstd.parquet",
+          "size_bytes": 790212579,
+          "sha256": "c3ba6b8e24d4d23082999bdb0d03c414ae26df4ad9995ee218804398421e5f90",
+          "stac_item_sha256": "25ea46e6388eed5375344111e2545277690ec58049e7e98e8e0514a7e8c92ed7",
+          "row_count": 13211253
+        },
+        {
+          "id": "00009",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00009-93abef72-4ce0-5b3d-8fba-748b05797e25-c000.zstd.parquet",
+          "size_bytes": 825508774,
+          "sha256": "b3a60d44244f6eadd2b93d1cbad4d65959183664185ac6f9ac9dc58f4631ae50",
+          "stac_item_sha256": "85469eb5a2106e984c1f411bf3c026e909b3497ba0704f68f5644c4ca98864e7",
+          "row_count": 13304848
+        },
+        {
+          "id": "00010",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00010-9ca00a8b-9321-5bf3-863f-fd59e5ea16f8-c000.zstd.parquet",
+          "size_bytes": 801694508,
+          "sha256": "4cc81a21b2e84c56fee2e61b6df99e0ea0a435d926392cc0f0ad266dd479c445",
+          "stac_item_sha256": "1a94a22aa1f88453e18d8a65f65e17a5f064dc646507c24daf05256474ecdce3",
+          "row_count": 13220344
+        },
+        {
+          "id": "00011",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00011-a6547b1f-9b78-52ec-a08a-5f7443d5b982-c000.zstd.parquet",
+          "size_bytes": 802863474,
+          "sha256": "9e9346eb84863b2ba71114269064a3d23e173f5bbbfada0d4929d1d8bbc67127",
+          "stac_item_sha256": "55666f15016fd3e7cbb031c26233700797e80fcec2df2f87836a59a158170706",
+          "row_count": 13241601
+        },
+        {
+          "id": "00012",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00012-cac18951-f85d-5c94-8557-5c84c9e7f07d-c000.zstd.parquet",
+          "size_bytes": 811668403,
+          "sha256": "17cea393b067707c5729dbdfebc8ba2de0b8d378ffbf28e71b61978d539429cb",
+          "stac_item_sha256": "c65748de4c5e57f000cee63d400d618880cfe6adad9e3cdb4bc081217aeadab1",
+          "row_count": 13334738
+        },
+        {
+          "id": "00013",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00013-a0cadeea-94c5-5f62-b3b3-9efdf0f5e66d-c000.zstd.parquet",
+          "size_bytes": 813750895,
+          "sha256": "6f0b0f46a78f07ed59f8b9909268cc6b1cc032875f60315ce4e68e7fcca88e4f",
+          "stac_item_sha256": "957846daa145a675ebd2bdb1a43abf77a0963af54a846afad6162b6ab75773bb",
+          "row_count": 13307386
+        },
+        {
+          "id": "00014",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00014-6f99e8d1-437d-5a87-9a81-406f1b8c11d7-c000.zstd.parquet",
+          "size_bytes": 802357675,
+          "sha256": "9e32120c7b8c71d55f8a0a4416bd136565276265750e467ae443619c0e92e09d",
+          "stac_item_sha256": "a000db538eeac9d7fd002683a2e03abbef53c374fdc893790362f7f97860e15b",
+          "row_count": 13261798
+        },
+        {
+          "id": "00015",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00015-66a780e9-b14d-57cc-bb42-aee5c679d72c-c000.zstd.parquet",
+          "size_bytes": 799053945,
+          "sha256": "32195b212476c9b98d106ef325a48bc45be4e0fd65c9162ebc4777ecc656b546",
+          "stac_item_sha256": "e082c5ff3a7abfee5f2215c9fc5eee07892857eba296132d2d31ad2e8abdbd29",
+          "row_count": 13270272
+        },
+        {
+          "id": "00016",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00016-1de32d89-3c96-5a86-ba01-546fe4e4f170-c000.zstd.parquet",
+          "size_bytes": 804219178,
+          "sha256": "4c77d9d568e23c10b281f22767815b820fdba06422324a0f998ba57c80988c1a",
+          "stac_item_sha256": "d0aedb5fec67a815d6fe72b9c0ad8ec047528e33e22069886ef16c01ce9a9f69",
+          "row_count": 13202777
+        },
+        {
+          "id": "00017",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00017-cc5ddb40-a2d9-5181-8178-43238b9325a4-c000.zstd.parquet",
+          "size_bytes": 801291257,
+          "sha256": "fa48fb425a99394ff1ba3c2d3beaa479158d709286aed0c66a90f30257b649e1",
+          "stac_item_sha256": "858aec1364d47e89a7813615321477a77626b4f1e0da488587aa59fae5aabebc",
+          "row_count": 13230053
+        },
+        {
+          "id": "00018",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00018-81e566eb-a212-5d26-99f7-b0de6b400683-c000.zstd.parquet",
+          "size_bytes": 796588628,
+          "sha256": "70cd1a01cbc41283ba06840930d4930829b8f2189c2f77834fbb1a1645da65c3",
+          "stac_item_sha256": "0c1a1f5edca7e4eeb4e7bec53bfa1a780f84236ea1d09edf8b24d0bf27af4f8f",
+          "row_count": 13276733
+        },
+        {
+          "id": "00019",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00019-97ab4b3f-c7c2-52e6-9b22-087a4026d53b-c000.zstd.parquet",
+          "size_bytes": 780441636,
+          "sha256": "01029b2f2f5adeffee8bfafedc63e369eb1ac09b549648d81e653c8d1c18cf63",
+          "stac_item_sha256": "9df1222fcd3bd4789aa975adead68224448b6937279457714c53cb3cab1287f5",
+          "row_count": 13266537
+        },
+        {
+          "id": "00020",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00020-63a68e88-9891-5d41-a0ab-bc7868f1623f-c000.zstd.parquet",
+          "size_bytes": 795971828,
+          "sha256": "4fd1c712abe570d4c31278b3379a99cbd819692bf58ac8d8da51e0fca46004c6",
+          "stac_item_sha256": "2b5ef6a4c60c56c4e177e9a0078170ea427feda3a841d0dc57159c0616a2a0d6",
+          "row_count": 13288719
+        },
+        {
+          "id": "00021",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00021-dd664961-bddd-5131-9af3-ca4f5b774070-c000.zstd.parquet",
+          "size_bytes": 790570976,
+          "sha256": "8a95b73529ff29c08a628568bfb447dbfd0cb7bc3c8acca99c1ad007479d188b",
+          "stac_item_sha256": "4e0d9c3b1ff0c3961edf381ab37770e4f79322ad7141f25900830a20b59cbf79",
+          "row_count": 13265803
+        },
+        {
+          "id": "00022",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00022-d7d79a41-ab58-515a-9494-4ce0a3d4f5f0-c000.zstd.parquet",
+          "size_bytes": 788485468,
+          "sha256": "14306838e6eb607f01da2c45975a6ca679d9298bd07d9f600983a997b17eba01",
+          "stac_item_sha256": "735873a6f1a2da51a39b407fedb56765f7d5f33fb4edc4afcd719f8f81f56112",
+          "row_count": 13273054
+        },
+        {
+          "id": "00023",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00023-aa19a8ca-938a-5244-9a10-097614c57c83-c000.zstd.parquet",
+          "size_bytes": 786881817,
+          "sha256": "763324d5442cde21840a7949a5d0c5e4ca2dbd73c1e13c83f383d8aee2ec399c",
+          "stac_item_sha256": "a7d2941f155aec2e465786bbf49382837766411004cb619ae142ca61b1e06aac",
+          "row_count": 13253623
+        },
+        {
+          "id": "00024",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00024-1fac5aa0-c61f-575c-9917-bb60903d0304-c000.zstd.parquet",
+          "size_bytes": 778557046,
+          "sha256": "9c5335f81ee71abff999d5893969f47b876f102017da7b61977354523d2afea2",
+          "stac_item_sha256": "6296a4090355362270af8a1e0756d81eea2d6aaccadb37402e7c29351909659f",
+          "row_count": 13367889
+        },
+        {
+          "id": "00025",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00025-4a4bf31b-451a-5558-85f2-63fdcf4c69b4-c000.zstd.parquet",
+          "size_bytes": 766617051,
+          "sha256": "7c2ad03cc709de1c84779664bddee2041d3cf07439de7045e8988b8a924d404d",
+          "stac_item_sha256": "b5e9247d1ae520dc351ffb4efffa3db695633471c7cb43f0feccdac1629b9c29",
+          "row_count": 13390860
+        },
+        {
+          "id": "00026",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00026-a679baaa-8a1e-5864-be0f-7792180b841e-c000.zstd.parquet",
+          "size_bytes": 767893559,
+          "sha256": "f49de5bdc51ed9a147ee42f37b8a32cd4f6ddfda296b540c1e7f242dd700ebfa",
+          "stac_item_sha256": "da5eec86c92789a9a36250d61dcb04a1db84f7e4f4984fa0d94615079edb586c",
+          "row_count": 13258263
+        },
+        {
+          "id": "00027",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00027-e3369571-caf3-56ee-b9c3-6e783a25dd93-c000.zstd.parquet",
+          "size_bytes": 782272270,
+          "sha256": "55390cfc8ab62a34a299b1d4cf8ce0a61e498a2a85e167367be2300d01fc2e1b",
+          "stac_item_sha256": "97f2c6a2e4bc8bc8eb5eb17c2c92de443890752ede0baa79973e9be7bc76ba11",
+          "row_count": 13312655
+        },
+        {
+          "id": "00028",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00028-fe77bc62-4624-5f55-8d58-4f02deec043a-c000.zstd.parquet",
+          "size_bytes": 764006106,
+          "sha256": "d068fc9ba3da9d1afec797d1c9527b6fcc67d507948012c28ad66a3bedc9d494",
+          "stac_item_sha256": "056c794e30c65f9d61113343cdf118746690f7945aa528fedc46b60dc9489165",
+          "row_count": 13297506
+        },
+        {
+          "id": "00029",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00029-3b1c803d-080e-519a-b571-f86ce6d73887-c000.zstd.parquet",
+          "size_bytes": 780884843,
+          "sha256": "aabe30e840b87c88adb096191b3a9dd40ff80e3378740de978052f705d0afdb6",
+          "stac_item_sha256": "a7b8f14db1f09d56c288d9dd514f71903f133da0bfc89ee15e74d4c3645bd2b3",
+          "row_count": 13311356
+        },
+        {
+          "id": "00030",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00030-e2b62a7d-8884-5ac7-bd18-ba8e5cfcafe5-c000.zstd.parquet",
+          "size_bytes": 762680878,
+          "sha256": "5f5eb5db17b574cbc0ff9ba4ec4ece3bc31a309c1b60b3fa712756b9a348f0d8",
+          "stac_item_sha256": "a5e0fe95d03d5a1d937b8e0b0a855e9d1da067d4259643e0f420b30917cae2a4",
+          "row_count": 13267105
+        },
+        {
+          "id": "00031",
+          "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00031-6acaa3b2-ca66-5a8a-8b55-f9f85591e511-c000.zstd.parquet",
+          "size_bytes": 732027186,
+          "sha256": "17da603a705ed8a8aff65109c6ab413278410c68e57f93d5e8e2b7d3e2a9dead",
+          "stac_item_sha256": "2941390d1ba8ef31bf5d31235287c8d97ba442e2afa047d7bed9698f5d7ff296",
+          "row_count": 13321460
+        }
+      ]
+    }
+  }
+}

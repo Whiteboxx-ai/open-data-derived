@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "offer_form": "ODbL-1.0-section-4.6-b",
+  "title": "Whiteboxx Overture Transportation base projection",
+  "publisher": "Overture Maps Foundation",
+  "release": "2026-11-18.0",
+  "schema": "2.0.0",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors, Overture Maps Foundation. Transportation includes data from TomTom.",
+  "attribution_url": "https://docs.overturemaps.org/attribution/#transportation",
+  "offer_url": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/offer.json",
+  "access": {
+    "price_usd": 0,
+    "authentication_required": false
+  },
+  "scope": {
+    "members": [
+      "segment",
+      "connector"
+    ],
+    "edition_scope": "worldwide",
+    "projection": "base",
+    "segment_rows": 354631439,
+    "connector_rows": 425897510,
+    "market_assignments": false
+  },
+  "publisher_inputs": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/transportation-inputs.json",
+  "method": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/recipe/publisher_projection.py",
+  "requirements": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/requirements.txt",
+  "reconciliation": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/base-projection-reconciliation.json",
+  "sha256sums": "https://raw.githubusercontent.com/Whiteboxx-ai/open-data-derived/main/overture_transportation/2026-11-18.0/SHA256SUMS"
+}
