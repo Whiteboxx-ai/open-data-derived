@@ -71,7 +71,6 @@ without warranty (section 7 of the licence).
 - Open Food Facts: Contains information from [Open Food Facts](https://world.openfoodfacts.org/data), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Individual contents of the database are under the [Database Contents License (DbCL)](https://opendatacommons.org/licenses/dbcl/1-0/). Source: Open Food Facts contributors.
 - Joint Research Centre: Source: (c) European Union, 1995-2026, JRC global river flood hazard maps v2.1.2; GHSL R2023A, ODbL 1.0 (share-alike); weights CC BY 4.0. Contains information from the [JRC global river flood hazard maps](https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
 - Transitland Atlas feeds: Contains information from the feeds named in each row's `license_ref`, listed in the [Transitland Atlas](https://github.com/transitland/transitland-atlas), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Credit each feed's publisher as given in the row's `license_ref`; Transitland Atlas.
-- Overture Maps: © OpenStreetMap contributors, Overture Maps Foundation. Contains information from the [Overture Maps Foundation places data](https://docs.overturemaps.org/attribution/), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Keep the per-source attribution listed on Overture's page.
 
 ## Changes made, in brief
 
@@ -87,7 +86,6 @@ without warranty (section 7 of the licence).
 - **Open Food Facts:** products are counted for each country they list, in total and by Nutri-Score grade and NOVA group, and, for six countries each month, the shares of products that are Nutri-Score A, Nutri-Score E, NOVA group 4 or organic are computed. The tables hold counts and shares only: no row about one product, no image and no contributor.
 - **JRC river floods:** each modelled river flood map is combined with GHSL residents and built-up surface, and the share of each area's residents and built-up surface where a flood reaches a depth is computed. The table holds shares by area, return period and depth: no raster cell and no building.
 - **Transitland feeds and France mobility access:** each public transport feed's routes, stops and route types are counted by country, one series for each feed, and only feeds licensed under the ODbL are published. The tables hold counts only: no timetable, trip or passenger.
-- **Overture Maps places:** places are put in 14 categories by a crosswalk of Overture's taxonomy and counted at the country, with each category's share, the total and the entropy of the mix. The four country tables hold counts and shares only: no place name, address or location. The offer for the aggregate uploads no row.
 
 ## Files
 
