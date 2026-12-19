@@ -21,6 +21,7 @@ the authoritative record.
 | [`stack_overflow_developer_survey`](stack_overflow_developer_survey/) | Reported AI tool use among surveyed respondents by country and role, and the worldwide results | 1,350 | Stack Exchange, Inc. | 2026 Developer Survey |
 | [`open_food_facts_catalog`](open_food_facts_catalog/) | Products listed for 40 countries, in total and by Nutri-Score grade and NOVA processing group | 400 | Open Food Facts | export of 18 December 2026 |
 | [`open_food_facts_non_us_product_label_context`](open_food_facts_non_us_product_label_context/) | Germany, Spain, France, the United Kingdom, Italy and the United States: products listed and the shares that are Nutri-Score A, Nutri-Score E, NOVA group 4 and organic, September to November 2026 | 90 | Open Food Facts | exports of September, October and November 2026 |
+| [`jrc_river_flood_exposure`](jrc_river_flood_exposure/) | Share of residents and of built-up surface in 2,524 regions and districts where a modelled river flood reaches a depth, for floods expected once in 10, 100 and 500 years | 30,288 | European Commission, Joint Research Centre | flood hazard maps v2.1.2 with GHSL R2023A 2020, read 27 November 2026 |
 
 Each folder has a note that gives the table's source, columns, changes made and limits.
 
@@ -66,6 +67,8 @@ without warranty (section 7 of the licence).
   for Indonesia (CC BY-IGO).
 - Stack Exchange, Inc. (2026): Contains information from the [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/), made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Publisher cell contents are under the [Database Contents License (DbCL) 1.0](https://opendatacommons.org/licenses/dbcl/1-0/).
 - Open Food Facts: Contains information from [Open Food Facts](https://world.openfoodfacts.org/data), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Individual contents of the database are under the [Database Contents License (DbCL)](https://opendatacommons.org/licenses/dbcl/1-0/). Source: Open Food Facts contributors.
+- Joint Research Centre: Source: (c) European Union, 1995-2026, JRC global river flood hazard maps v2.1.2; GHSL R2023A, ODbL 1.0 (share-alike); weights CC BY 4.0. Contains information from the [JRC global river flood hazard maps](https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+- Overture Maps: © OpenStreetMap contributors, Overture Maps Foundation. Contains information from the [Overture Maps Foundation places data](https://docs.overturemaps.org/attribution/), which is made available here under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Keep the per-source attribution listed on Overture's page.
 
 ## Changes made, in brief
 
@@ -79,6 +82,8 @@ without warranty (section 7 of the licence).
   category, method and place. The tables hold counts, sums and medians: no row about one tender, award, contract or supplier.
 - **Stack Overflow Developer Survey:** answers to one multi-select question are tabulated by country and reported role. The table contains group counts, sample sizes and percentages for cohorts with at least 20 answers.
 - **Open Food Facts:** products are counted for each country they list, in total and by Nutri-Score grade and NOVA group, and, for six countries each month, the shares of products that are Nutri-Score A, Nutri-Score E, NOVA group 4 or organic are computed. The tables hold counts and shares only: no row about one product, no image and no contributor.
+- **JRC river floods:** each modelled river flood map is combined with GHSL residents and built-up surface, and the share of each area's residents and built-up surface where a flood reaches a depth is computed. The table holds shares by area, return period and depth: no raster cell and no building.
+- **Overture Maps places:** places are put in 14 categories by a crosswalk of Overture's taxonomy and counted at the country, with each category's share, the total and the entropy of the mix. The four country tables hold counts and shares only: no place name, address or location. The offer for the aggregate uploads no row.
 
 ## Files
 
